@@ -217,6 +217,90 @@ LangString SA_FINISH_HINT 1025 "شكراً لانضمامك إلينا — اض�
 LangString SA_SOUND_ON 1025 "الصوت: يعمل"
 LangString SA_SOUND_OFF 1025 "الصوت: صامت"
 
+; Uninstaller English (1033)
+LangString SA_UN_WELCOME_TITLE 1033 "Uninstall SecretArea Desktop"
+LangString SA_UN_WELCOME_HERO 1033 "Remove SecretArea from PC"
+LangString SA_UN_FEAT_FILES 1033 "Application Files"
+LangString SA_UN_FEAT_SHORTCUTS 1033 "App Shortcuts"
+LangString SA_UN_FEAT_REGISTRY 1033 "Windows Registry"
+LangString SA_UN_FEAT_CACHE 1033 "Desktop Components"
+LangString SA_UN_WELCOME_INFO 1033 "Click Uninstall to remove SecretArea Desktop."
+LangString SA_UN_NEXT_BTN 1033 "&Uninstall"
+LangString SA_UN_MODE_HEADER_TITLE 1033 "Choose Uninstall Scope"
+LangString SA_UN_PROGRESS_H_TITLE 1033 "Uninstalling SecretArea Desktop"
+LangString SA_UN_PROGRESS_CARD_TITLE 1033 "Removal Progress"
+LangString SA_UN_TARGET_PREFIX 1033 "Removing from:"
+LangString SA_UN_PHASE_REMOVING 1033 "Removing SecretArea Desktop files and shortcuts..."
+LangString SA_UN_FINISH_HEADER_TITLE 1033 "SecretArea Desktop Uninstalled"
+LangString SA_UN_FINISH_HERO_T 1033 "Uninstall Complete"
+LangString SA_UN_FINISH_REMOVED_T 1033 "Program Files Removed"
+LangString SA_UN_FINISH_CLEANED_T 1033 "Shortcuts & Entry Cleared"
+LangString SA_UN_FINISH_THANKS 1033 "Thanks for using SecretArea Desktop — reinstall anytime."
+LangString SA_UN_FINISH_HINT 1033 "Select Finish to close the uninstaller."
+
+; Uninstaller French (1036)
+LangString SA_UN_WELCOME_TITLE 1036 "Désinstaller SecretArea Desktop"
+LangString SA_UN_WELCOME_HERO 1036 "Supprimer SecretArea du PC"
+LangString SA_UN_FEAT_FILES 1036 "Fichiers du programme"
+LangString SA_UN_FEAT_SHORTCUTS 1036 "Raccourcis bureau"
+LangString SA_UN_FEAT_REGISTRY 1036 "Registre Windows"
+LangString SA_UN_FEAT_CACHE 1036 "Composants bureau"
+LangString SA_UN_WELCOME_INFO 1036 "Cliquez sur Désinstaller pour supprimer SecretArea."
+LangString SA_UN_NEXT_BTN 1036 "&Désinstaller"
+LangString SA_UN_MODE_HEADER_TITLE 1036 "Choisir la portée de suppression"
+LangString SA_UN_PROGRESS_H_TITLE 1036 "Désinstallation de SecretArea Desktop"
+LangString SA_UN_PROGRESS_CARD_TITLE 1036 "Progression de la suppression"
+LangString SA_UN_TARGET_PREFIX 1036 "Suppression depuis :"
+LangString SA_UN_PHASE_REMOVING 1036 "Suppression des fichiers et raccourcis SecretArea..."
+LangString SA_UN_FINISH_HEADER_TITLE 1036 "SecretArea Desktop désinstallé"
+LangString SA_UN_FINISH_HERO_T 1036 "Désinstallation terminée"
+LangString SA_UN_FINISH_REMOVED_T 1036 "Programme supprimé"
+LangString SA_UN_FINISH_CLEANED_T 1036 "Raccourcis et entrée effacés"
+LangString SA_UN_FINISH_THANKS 1036 "Merci d’avoir utilisé SecretArea Desktop — à bientôt !"
+LangString SA_UN_FINISH_HINT 1036 "Cliquez sur Terminer pour fermer."
+
+; Uninstaller Spanish International (3082)
+LangString SA_UN_WELCOME_TITLE 3082 "Desinstalar SecretArea Desktop"
+LangString SA_UN_WELCOME_HERO 3082 "Eliminar SecretArea del PC"
+LangString SA_UN_FEAT_FILES 3082 "Archivos del programa"
+LangString SA_UN_FEAT_SHORTCUTS 3082 "Accesos directos"
+LangString SA_UN_FEAT_REGISTRY 3082 "Registro de Windows"
+LangString SA_UN_FEAT_CACHE 3082 "Componentes desktop"
+LangString SA_UN_WELCOME_INFO 3082 "Pulsa Desinstalar para eliminar SecretArea."
+LangString SA_UN_NEXT_BTN 3082 "&Desinstalar"
+LangString SA_UN_MODE_HEADER_TITLE 3082 "Elegir qué instalación quitar"
+LangString SA_UN_PROGRESS_H_TITLE 3082 "Desinstalando SecretArea Desktop"
+LangString SA_UN_PROGRESS_CARD_TITLE 3082 "Progreso de desinstalación"
+LangString SA_UN_TARGET_PREFIX 3082 "Eliminando de:"
+LangString SA_UN_PHASE_REMOVING 3082 "Eliminando archivos y accesos directos de SecretArea..."
+LangString SA_UN_FINISH_HEADER_TITLE 3082 "SecretArea Desktop desinstalado"
+LangString SA_UN_FINISH_HERO_T 3082 "Desinstalación completada"
+LangString SA_UN_FINISH_REMOVED_T 3082 "Programa eliminado"
+LangString SA_UN_FINISH_CLEANED_T 3082 "Accesos y registro borrados"
+LangString SA_UN_FINISH_THANKS 3082 "Gracias por usar SecretArea Desktop — vuelve cuando quieras."
+LangString SA_UN_FINISH_HINT 3082 "Pulsa Finalizar para cerrar."
+
+; Uninstaller Arabic (1025 - RTL)
+LangString SA_UN_WELCOME_TITLE 1025 "إزالة تثبيت SecretArea Desktop"
+LangString SA_UN_WELCOME_HERO 1025 "إزالة SecretArea من الجهاز"
+LangString SA_UN_FEAT_FILES 1025 "ملفات التطبيق"
+LangString SA_UN_FEAT_SHORTCUTS 1025 "اختصارات التطبيق"
+LangString SA_UN_FEAT_REGISTRY 1025 "سجل ويندوز"
+LangString SA_UN_FEAT_CACHE 1025 "مكونات سطح المكتب"
+LangString SA_UN_WELCOME_INFO 1025 "اضغط إزالة التثبيت لحذف SecretArea."
+LangString SA_UN_NEXT_BTN 1025 "&إزالة التثبيت"
+LangString SA_UN_MODE_HEADER_TITLE 1025 "اختر نطاق إزالة التثبيت"
+LangString SA_UN_PROGRESS_H_TITLE 1025 "جارٍ إزالة SecretArea Desktop"
+LangString SA_UN_PROGRESS_CARD_TITLE 1025 "تقدّم إزالة التثبيت"
+LangString SA_UN_TARGET_PREFIX 1025 "جارٍ الحذف من:"
+LangString SA_UN_PHASE_REMOVING 1025 "جارٍ حذف ملفات واختصارات SecretArea Desktop..."
+LangString SA_UN_FINISH_HEADER_TITLE 1025 "تمت إزالة SecretArea Desktop"
+LangString SA_UN_FINISH_HERO_T 1025 "اكتملت إزالة التثبيت"
+LangString SA_UN_FINISH_REMOVED_T 1025 "تمت إزالة البرنامج"
+LangString SA_UN_FINISH_CLEANED_T 1025 "تم مسح الاختصارات والسجل"
+LangString SA_UN_FINISH_THANKS 1025 "شكراً لاستخدامك SecretArea Desktop — يمكنك إعادة التثبيت في أي وقت."
+LangString SA_UN_FINISH_HINT 1025 "اضغط إنهاء لإغلاق برنامج الإزالة."
+
 
 ; ---------------------------------------------------------------------------
 ; Variables (separated cleanly for Installer vs Uninstaller under -WX)
@@ -280,7 +364,54 @@ LangString SA_SOUND_OFF 1025 "الصوت: صامت"
   Var /GLOBAL saFinishHaloCtrl
   Var /GLOBAL saFinishHaloBmp
 !else
+  Var /GLOBAL saUnGdipToken
+  Var /GLOBAL saUnAssetsReady
+  Var /GLOBAL saUnNoSound
+  Var /GLOBAL saUnMusicPlaying
+  Var /GLOBAL saUnSoundToggleBtn
+  Var /GLOBAL saUnReducedMotion
+  Var /GLOBAL saUnSidebarCtrl
+  Var /GLOBAL saUnSidebarBmp
+  Var /GLOBAL saUnDividerCtrl
+  Var /GLOBAL saUnHeaderAccentCtrl
+  Var /GLOBAL saUnFooterDividerCtrl
+  Var /GLOBAL saUnHeaderIcon
+  Var /GLOBAL saUnTitleFont
+  Var /GLOBAL saUnCardTitleFont
   Var /GLOBAL saUnBoldFont
+  Var /GLOBAL saUnSmallFont
+
+  Var /GLOBAL saUnDlg
+  Var /GLOBAL saUnDlgW
+  Var /GLOBAL saUnDlgH
+  Var /GLOBAL saUnUsableW
+  Var /GLOBAL saUnGapPx
+  Var /GLOBAL saUnPadPx
+  Var /GLOBAL saUnColW
+  Var /GLOBAL saUnCol2X
+  Var /GLOBAL saUnCol2W
+  Var /GLOBAL saUnBoxX
+  Var /GLOBAL saUnBoxY
+  Var /GLOBAL saUnBoxW
+  Var /GLOBAL saUnBoxH
+  Var /GLOBAL saUnIconPx
+  Var /GLOBAL saUnCardHwnd
+  Var /GLOBAL saUnTmpIconPath
+  Var /GLOBAL saUnTmpBmp
+  Var /GLOBAL saUnTmpIcon
+  Var /GLOBAL saUnTempBmp1
+  Var /GLOBAL saUnTempBmp2
+  Var /GLOBAL saUnTempBmp3
+  Var /GLOBAL saUnTempBmp4
+  Var /GLOBAL saUnTempBmp5
+  Var /GLOBAL saUnTempIcon0
+  Var /GLOBAL saUnTempIcon1
+  Var /GLOBAL saUnTempIcon2
+  Var /GLOBAL saUnTempIcon3
+  Var /GLOBAL saUnTempIcon4
+
+  Var /GLOBAL saUnFinishHaloCtrl
+  Var /GLOBAL saUnFinishHaloBmp
 !endif
 
 ; ---------------------------------------------------------------------------
@@ -2150,26 +2281,1626 @@ LangString SA_SOUND_OFF 1025 "الصوت: صامت"
 
 !else
 ; ---------------------------------------------------------------------------
-; Uninstaller UI Styling inside customHeader (MUI2 vars exist here)
+; Uninstaller Experience: Modern Dark/Purple/Gold Branded UI Across All Steps
 ; ---------------------------------------------------------------------------
+!macro _SA_UN_FREE_BMP VAR
+  ${If} ${VAR} != 0
+    System::Call 'GDI32::DeleteObject(p ${VAR})'
+    StrCpy ${VAR} 0
+  ${EndIf}
+!macroend
+
+!macro _SA_UN_FREE_ICO VAR
+  ${If} ${VAR} != 0
+    System::Call 'USER32::DestroyIcon(p ${VAR})'
+    StrCpy ${VAR} 0
+  ${EndIf}
+!macroend
+
+!macro SA_UnRenderFeatureCard COL YPCT HPCT ICON_FILE TITLE_TXT OUT_BMP OUT_ICON
+  ${If} ${COL} == 0
+    StrCpy $saUnBoxX 0
+    StrCpy $saUnBoxW $saUnColW
+  ${Else}
+    StrCpy $saUnBoxX $saUnCol2X
+    StrCpy $saUnBoxW $saUnCol2W
+  ${EndIf}
+  IntOp $saUnBoxY $saUnDlgH * ${YPCT}
+  IntOp $saUnBoxY $saUnBoxY / 1000
+  IntOp $saUnBoxH $saUnDlgH * ${HPCT}
+  IntOp $saUnBoxH $saUnBoxH / 1000
+
+  IntOp $saUnIconPx $saUnBoxH * 46
+  IntOp $saUnIconPx $saUnIconPx / 100
+  ${If} $saUnIconPx < 18
+    StrCpy $saUnIconPx 18
+  ${EndIf}
+  ${If} $saUnIconPx > 28
+    StrCpy $saUnIconPx 28
+  ${EndIf}
+
+  IntOp $R1 $saUnBoxX + $saUnPadPx
+  IntOp $R2 $saUnBoxH - $saUnIconPx
+  IntOp $R2 $R2 / 2
+  IntOp $R2 $saUnBoxY + $R2
+
+  ${NSD_CreateIcon} 0u 0u 16u 16u ""
+  Pop $saUnCardHwnd
+  SetCtlColors $saUnCardHwnd "" "171B2B"
+  System::Call 'USER32::SetWindowPos(p $saUnCardHwnd, p 0, i $R1, i $R2, i $saUnIconPx, i $saUnIconPx, i 0x0010)'
+  StrCpy $saUnTmpIconPath "${ICON_FILE}"
+  Call un.SecretAreaLoadCardIcon
+  StrCpy ${OUT_ICON} $saUnTmpIcon
+
+  IntOp $R1 $R1 + $saUnIconPx
+  IntOp $R1 $R1 + $saUnPadPx
+  IntOp $R3 $saUnBoxX + $saUnBoxW
+  IntOp $R3 $R3 - $R1
+  IntOp $R3 $R3 - $saUnPadPx
+  ${If} $R3 < 20
+    StrCpy $R3 20
+  ${EndIf}
+
+  IntOp $R2 $saUnBoxY + 2
+  IntOp $R4 $saUnBoxH - 4
+  ${NSD_CreateLabel} 0u 0u 40u 12u "${TITLE_TXT}"
+  Pop $0
+  SendMessage $0 ${WM_SETFONT} $saUnBoldFont 0
+  SetCtlColors $0 "F5F3FF" "171B2B"
+  Push $0
+  Call un.SecretAreaEnableSingleLineLabel
+  System::Call 'USER32::SetWindowPos(p $0, p 0, i $R1, i $R2, i $R3, i $R4, i 0x0010)'
+
+  ${NSD_CreateBitmap} 0u 0u 40u 20u ""
+  Pop $saUnCardHwnd
+  Call un.SecretAreaPrepBoxBitmapStyle
+  StrCpy $R3 $saUnBoxW
+  StrCpy $R4 $saUnBoxH
+  StrCpy $R5 0
+  StrCpy $R6 0xFF7000FF
+  StrCpy $R7 0xFFFFC000
+  Call un.SecretAreaBuildStyledBoxBmp
+  StrCpy ${OUT_BMP} $saUnTmpBmp
+  ${If} ${OUT_BMP} != 0
+    SendMessage $saUnCardHwnd ${STM_SETIMAGE} ${IMAGE_BITMAP} ${OUT_BMP}
+  ${EndIf}
+  System::Call 'USER32::SetWindowPos(p $saUnCardHwnd, p 1, i $saUnBoxX, i $saUnBoxY, i $saUnBoxW, i $saUnBoxH, i 0x0010)'
+!macroend
+
+!macro customUnInit
+  ${GetParameters} $R0
+  ClearErrors
+  ${GetOptions} $R0 "/LANG=" $R1
+  ${IfNot} ${Errors}
+    ${If} $R1 == "fr"
+    ${OrIf} $R1 == "fr_FR"
+    ${OrIf} $R1 == "1036"
+      StrCpy $LANGUAGE 1036
+    ${ElseIf} $R1 == "es"
+    ${OrIf} $R1 == "es_ES"
+    ${OrIf} $R1 == "3082"
+      StrCpy $LANGUAGE 3082
+    ${ElseIf} $R1 == "ar"
+    ${OrIf} $R1 == "ar_SA"
+    ${OrIf} $R1 == "1025"
+      StrCpy $LANGUAGE 1025
+    ${ElseIf} $R1 == "en"
+    ${OrIf} $R1 == "en_US"
+    ${OrIf} $R1 == "1033"
+      StrCpy $LANGUAGE 1033
+    ${EndIf}
+  ${EndIf}
+
+  StrCpy $saUnNoSound "0"
+  ClearErrors
+  ${GetOptions} $R0 "/NOSOUND" $R1
+  ${IfNot} ${Errors}
+    StrCpy $saUnNoSound "1"
+  ${EndIf}
+!macroend
+
+!macro customUnWelcomePage
+  UninstPage custom un.SecretAreaUnWelcomeShow un.SecretAreaUnWelcomeLeave
+    Caption " "
+!macroend
+
+!macro customInstallMode
+  !define MUI_PAGE_CUSTOMFUNCTION_SHOW un.SecretAreaUnInstallModeShow
+!macroend
+
+!macro customUnInstall
+  ${IfNot} ${Silent}
+    Call un.SecretAreaStyleUnInstFilesPage
+    DetailPrint "$(SA_UN_PHASE_REMOVING)"
+  ${EndIf}
+  SetAutoClose true
+!macroend
+
+!macro customUninstallPage
+  !define MUI_PAGE_CUSTOMFUNCTION_SHOW un.SecretAreaUnFinishShow
+  !define MUI_PAGE_CUSTOMFUNCTION_LEAVE un.SecretAreaUnFinishLeave
+!macroend
+
 !macro customHeader
+  ShowUninstDetails hide
+
+  Function un.SecretAreaEnsureAssets
+    ${If} $saUnAssetsReady == "1"
+      Return
+    ${EndIf}
+    StrCpy $saUnAssetsReady "1"
+    InitPluginsDir
+
+    File "/oname=$PLUGINSDIR\sa-sidebar.png" "${SA_SIDEBAR_PNG_SRC}"
+    File "/oname=$PLUGINSDIR\sa-sidebar.bmp" "${SA_SIDEBAR_BMP_SRC}"
+
+    File "/oname=$PLUGINSDIR\sa-welcome.ico" "${SA_ICONS_DIR}\welcome.ico"
+    File "/oname=$PLUGINSDIR\sa-install.ico" "${SA_ICONS_DIR}\install.ico"
+    File "/oname=$PLUGINSDIR\sa-progress.ico" "${SA_ICONS_DIR}\progress.ico"
+    File "/oname=$PLUGINSDIR\sa-completion.ico" "${SA_ICONS_DIR}\completion.ico"
+    File "/oname=$PLUGINSDIR\sa-launcher.ico" "${SA_ICONS_DIR}\launcher.ico"
+    File "/oname=$PLUGINSDIR\sa-downloads.ico" "${SA_ICONS_DIR}\downloads.ico"
+    File "/oname=$PLUGINSDIR\sa-hardware.ico" "${SA_ICONS_DIR}\hardware.ico"
+    File "/oname=$PLUGINSDIR\sa-settings.ico" "${SA_ICONS_DIR}\settings.ico"
+
+    File "/oname=$PLUGINSDIR\sa-step.wav" "${SA_SOUNDS_DIR}\step.wav"
+    File "/oname=$PLUGINSDIR\sa-click.wav" "${SA_SOUNDS_DIR}\click.wav"
+    File "/oname=$PLUGINSDIR\sa-complete.wav" "${SA_SOUNDS_DIR}\complete.wav"
+    File "/oname=$PLUGINSDIR\sa-ambient.wav" "${SA_SOUNDS_DIR}\ambient.wav"
+  FunctionEnd
+
+  Function un.SecretAreaPlaySound
+    Exch $0
+    ${If} $saUnNoSound == "1"
+    ${OrIf} ${Silent}
+    ${OrIf} $saUnReducedMotion == "1"
+      Pop $0
+      Return
+    ${EndIf}
+    ${If} ${FileExists} "$0"
+      System::Call 'WINMM::PlaySoundW(w r0, p 0, i ${SA_SND_ASYNC_NODEFAULT}) i.r1'
+    ${EndIf}
+    Pop $0
+  FunctionEnd
+
+  Function un.SecretAreaPlayClick
+    Push "$PLUGINSDIR\sa-click.wav"
+    Call un.SecretAreaPlaySound
+  FunctionEnd
+
+  Function un.SecretAreaStartAmbientMusic
+    ${If} $saUnNoSound == "1"
+    ${OrIf} ${Silent}
+    ${OrIf} $saUnReducedMotion == "1"
+    ${OrIf} $saUnMusicPlaying == "1"
+      Return
+    ${EndIf}
+    ${If} ${FileExists} "$PLUGINSDIR\sa-ambient.wav"
+      System::Call 'WINMM::mciSendStringW(w "open $\"$PLUGINSDIR\sa-ambient.wav$\" type waveaudio alias sa_un_bgm", w "", i 0, p 0) i.r0'
+      ${If} $0 == 0
+        System::Call 'WINMM::mciSendStringW(w "play sa_un_bgm repeat", w "", i 0, p 0) i.r0'
+        ${If} $0 == 0
+          StrCpy $saUnMusicPlaying "1"
+        ${Else}
+          System::Call 'WINMM::mciSendStringW(w "close sa_un_bgm", w "", i 0, p 0)'
+        ${EndIf}
+      ${EndIf}
+    ${EndIf}
+  FunctionEnd
+
+  Function un.SecretAreaStopAmbientMusic
+    ${If} $saUnMusicPlaying == "1"
+      System::Call 'WINMM::mciSendStringW(w "stop sa_un_bgm", w "", i 0, p 0)'
+      System::Call 'WINMM::mciSendStringW(w "close sa_un_bgm", w "", i 0, p 0)'
+      StrCpy $saUnMusicPlaying "0"
+    ${EndIf}
+  FunctionEnd
+
+  Function un.SecretAreaOnToggleSound
+    Pop $0
+    ${If} $saUnNoSound == "1"
+      StrCpy $saUnNoSound "0"
+      Call un.SecretAreaStartAmbientMusic
+      Call un.SecretAreaPlayClick
+      ${If} $saUnSoundToggleBtn != 0
+        SendMessage $saUnSoundToggleBtn ${WM_SETTEXT} 0 "STR:$(SA_SOUND_ON)"
+      ${EndIf}
+    ${Else}
+      StrCpy $saUnNoSound "1"
+      Call un.SecretAreaStopAmbientMusic
+      ${If} $saUnSoundToggleBtn != 0
+        SendMessage $saUnSoundToggleBtn ${WM_SETTEXT} 0 "STR:$(SA_SOUND_OFF)"
+      ${EndIf}
+    ${EndIf}
+  FunctionEnd
+
+  Function un.SecretAreaCreateSoundToggle
+    Exch $R4
+    Exch
+    Exch $R2
+    Push $0
+    Push $1
+    IntOp $0 $saUnUsableW - 76
+    ${If} $0 < 0
+      StrCpy $0 0
+    ${EndIf}
+    ${If} $saUnNoSound == "1"
+      StrCpy $1 "$(SA_SOUND_OFF)"
+    ${Else}
+      StrCpy $1 "$(SA_SOUND_ON)"
+    ${EndIf}
+    ${NSD_CreateButton} 0u 0u 40u 14u "$1"
+    Pop $saUnSoundToggleBtn
+    ${If} $saUnSoundToggleBtn != 0
+      SendMessage $saUnSoundToggleBtn ${WM_SETFONT} $saUnSmallFont 0
+      System::Call 'UXTHEME::SetWindowTheme(p $saUnSoundToggleBtn, w "DarkMode_Explorer", p 0)'
+      System::Call 'USER32::SetWindowPos(p $saUnSoundToggleBtn, p 0, i $0, i $R2, i 76, i $R4, i 0x0010)'
+      ${NSD_OnClick} $saUnSoundToggleBtn un.SecretAreaOnToggleSound
+    ${EndIf}
+    Pop $1
+    Pop $0
+    Pop $R2
+    Pop $R4
+  FunctionEnd
+
+  Function un.SecretAreaSetHeaderIcon
+    Exch $0
+    Push $1
+    Push $2
+    Push $3
+    Push $4
+    ${If} $mui.Header.Image != 0
+    ${AndIf} ${FileExists} "$0"
+      StrCpy $3 28
+      System::Call '*(i,i,i,i) p.r2'
+      ${If} $2 != 0
+        System::Call 'USER32::GetClientRect(p $mui.Header.Image, p r2)'
+        System::Call '*$2(i, i, i.r3, i.r4)'
+        System::Free $2
+        ${If} $4 < $3
+          StrCpy $3 $4
+        ${EndIf}
+        ${If} $3 < 16
+          StrCpy $3 28
+        ${EndIf}
+        ${If} $3 > 64
+          StrCpy $3 64
+        ${EndIf}
+      ${EndIf}
+      System::Call 'USER32::LoadImageW(p 0, w r0, i ${SA_IMAGE_ICON}, i r3, i r3, i ${SA_LR_LOADFROMFILE}) p.r1'
+      ${If} $1 != 0
+        SendMessage $mui.Header.Image ${SA_STM_SETICON} $1 0
+        ShowWindow $mui.Header.Image ${SW_SHOW}
+        System::Call 'USER32::InvalidateRect(p $mui.Header.Image, p 0, i 1)'
+        ${If} $saUnHeaderIcon != 0
+          System::Call 'USER32::DestroyIcon(p $saUnHeaderIcon)'
+        ${EndIf}
+        StrCpy $saUnHeaderIcon $1
+      ${EndIf}
+    ${EndIf}
+    Pop $4
+    Pop $3
+    Pop $2
+    Pop $1
+    Pop $0
+  FunctionEnd
+
+  Function un.SecretAreaSnapPageTo1018
+    Exch $0
+    Push $R1
+    Push $R2
+    Push $R3
+    Push $R4
+    ${If} $0 != 0
+      !insertmacro SA_MapRightRect $HWNDPARENT 186 44 262 166
+      System::Call 'USER32::SetWindowPos(p r0, p 0, i R1, i R2, i R3, i R4, i 0x0014)'
+    ${EndIf}
+    Pop $R4
+    Pop $R3
+    Pop $R2
+    Pop $R1
+    Pop $0
+  FunctionEnd
+
+  Function un.SecretAreaHideHeaderSubText
+    ${If} $mui.Header.SubText != 0
+      SendMessage $mui.Header.SubText ${WM_SETTEXT} 0 "STR:"
+      ShowWindow $mui.Header.SubText ${SW_HIDE}
+      EnableWindow $mui.Header.SubText 0
+    ${EndIf}
+  FunctionEnd
+
+  Function un.SecretAreaSetHeaderTitle
+    Exch $0
+    Push $1
+    Push $R1
+    Push $R2
+    Push $R3
+    Push $R4
+
+    ${If} $mui.Header.Background != 0
+      System::Call 'USER32::GetWindowLongW(p $mui.Header.Background, i -16) i.r1'
+      IntOp $1 $1 | ${SA_WS_CLIPSIBLINGS}
+      System::Call 'USER32::SetWindowLongW(p $mui.Header.Background, i -16, i r1)'
+      System::Call 'USER32::SetWindowPos(p $mui.Header.Background, p 1, i 0, i 0, i 0, i 0, i 0x0013)'
+    ${EndIf}
+
+    ${If} $mui.Header.Text != 0
+      SendMessage $mui.Header.Text ${WM_SETTEXT} 0 "STR:$0"
+      SetCtlColors $mui.Header.Text "F5F3FF" "171B2B"
+      SendMessage $mui.Header.Text ${WM_SETFONT} $saUnCardTitleFont 0
+      EnableWindow $mui.Header.Text 1
+      ShowWindow $mui.Header.Text ${SW_SHOW}
+
+      Push $mui.Header.Text
+      Call un.SecretAreaEnableSingleLineLabel
+
+      !insertmacro SA_MapRightRect $HWNDPARENT 214 11 234 16
+      System::Call 'USER32::SetWindowPos(p $mui.Header.Text, p 0, i R1, i R2, i R3, i R4, i 0x0010)'
+      System::Call 'USER32::InvalidateRect(p $mui.Header.Text, p 0, i 1)'
+    ${EndIf}
+
+    ${If} $mui.Header.Image != 0
+      System::Call 'USER32::SetWindowPos(p $mui.Header.Image, p 0, i 0, i 0, i 0, i 0, i 0x0013)'
+      System::Call 'USER32::InvalidateRect(p $mui.Header.Image, p 0, i 1)'
+    ${EndIf}
+
+    Pop $R4
+    Pop $R3
+    Pop $R2
+    Pop $R1
+    Pop $1
+    Pop $0
+  FunctionEnd
+
+  Function un.SecretAreaMeasureClient
+    Exch $0
+    Push $1
+    Push $2
+    Push $3
+    StrCpy $saUnDlgW 392
+    StrCpy $saUnDlgH 270
+    ${If} $0 != 0
+      System::Call '*(i,i,i,i) p.r1'
+      ${If} $1 != 0
+        System::Call 'USER32::GetClientRect(p r0, p r1) i.r2'
+        ${If} $2 != 0
+          System::Call '*$1(i, i, i.r2, i.r3)'
+          ${If} $2 > 100
+          ${AndIf} $3 > 100
+            StrCpy $saUnDlgW $2
+            StrCpy $saUnDlgH $3
+          ${EndIf}
+        ${EndIf}
+        System::Free $1
+      ${EndIf}
+    ${EndIf}
+
+    IntOp $saUnUsableW $saUnDlgW - 1
+    IntOp $saUnGapPx $saUnUsableW * 4
+    IntOp $saUnGapPx $saUnGapPx / 100
+    ${If} $saUnGapPx < 10
+      StrCpy $saUnGapPx 10
+    ${EndIf}
+
+    IntOp $saUnPadPx $saUnUsableW * 25
+    IntOp $saUnPadPx $saUnPadPx / 1000
+    ${If} $saUnPadPx < 7
+      StrCpy $saUnPadPx 7
+    ${EndIf}
+    ${If} $saUnPadPx > 14
+      StrCpy $saUnPadPx 14
+    ${EndIf}
+
+    IntOp $saUnColW $saUnUsableW - $saUnGapPx
+    IntOp $saUnColW $saUnColW / 2
+    IntOp $saUnCol2X $saUnColW + $saUnGapPx
+    IntOp $saUnCol2W $saUnUsableW - $saUnCol2X
+
+    Pop $3
+    Pop $2
+    Pop $1
+    Pop $0
+  FunctionEnd
+
+  Function un.SecretAreaEnableNoPrefix
+    Exch $0
+    Push $1
+    ${If} $0 != 0
+      System::Call 'USER32::GetWindowLongW(p r0, i -16) i.r1'
+      IntOp $1 $1 | ${SA_SS_NOPREFIX}
+      IntOp $1 $1 | ${SA_WS_CLIPSIBLINGS}
+      System::Call 'USER32::SetWindowLongW(p r0, i -16, i r1)'
+    ${EndIf}
+    Pop $1
+    Pop $0
+  FunctionEnd
+
+  Function un.SecretAreaEnableSingleLineLabel
+    Exch $0
+    Push $1
+    ${If} $0 != 0
+      System::Call 'USER32::GetWindowLongW(p r0, i -16) i.r1'
+      IntOp $1 $1 | ${SA_SS_NOPREFIX}
+      IntOp $1 $1 | ${SA_SS_CENTERIMAGE}
+      IntOp $1 $1 | ${SA_SS_ENDELLIPSIS}
+      IntOp $1 $1 | ${SA_WS_CLIPSIBLINGS}
+      System::Call 'USER32::SetWindowLongW(p r0, i -16, i r1)'
+    ${EndIf}
+    Pop $1
+    Pop $0
+  FunctionEnd
+
+  Function un.SecretAreaPrepBoxBitmapStyle
+    Push $0
+    ${If} $saUnCardHwnd != 0
+      System::Call 'USER32::GetWindowLongW(p $saUnCardHwnd, i -16) i.r0'
+      IntOp $0 $0 | ${SA_WS_CLIPSIBLINGS}
+      IntOp $0 $0 | ${SA_SS_REALSIZECONTROL}
+      System::Call 'USER32::SetWindowLongW(p $saUnCardHwnd, i -16, i r0)'
+    ${EndIf}
+    Pop $0
+  FunctionEnd
+
+  Function un.SecretAreaLoadCardIcon
+    Push $0
+    Push $1
+    Push $2
+    Push $3
+    StrCpy $saUnTmpIcon 0
+    ${If} $saUnCardHwnd != 0
+    ${AndIf} ${FileExists} "$saUnTmpIconPath"
+      System::Call 'USER32::GetWindowLongW(p $saUnCardHwnd, i -16) i.r0'
+      IntOp $0 $0 & 0xFFFFFFE0
+      IntOp $0 $0 | ${SA_SS_ICON}
+      IntOp $0 $0 | ${SA_SS_CENTERIMAGE}
+      IntOp $0 $0 | ${SA_WS_CLIPSIBLINGS}
+      System::Call 'USER32::SetWindowLongW(p $saUnCardHwnd, i -16, i r0)'
+
+      StrCpy $2 20
+      System::Call '*(i,i,i,i) p.r1'
+      ${If} $1 != 0
+        System::Call 'USER32::GetClientRect(p $saUnCardHwnd, p r1)'
+        System::Call '*$1(i, i, i.r2, i.r3)'
+        System::Free $1
+        ${If} $3 < $2
+          StrCpy $2 $3
+        ${EndIf}
+        ${If} $2 < 16
+          StrCpy $2 20
+        ${EndIf}
+        ${If} $2 > 64
+          StrCpy $2 64
+        ${EndIf}
+      ${EndIf}
+
+      System::Call 'USER32::LoadImageW(p 0, w "$saUnTmpIconPath", i ${SA_IMAGE_ICON}, i r2, i r2, i ${SA_LR_LOADFROMFILE}) p.r0'
+      ${If} $0 != 0
+        SendMessage $saUnCardHwnd ${SA_STM_SETICON} $0 0
+        ShowWindow $saUnCardHwnd ${SW_SHOW}
+        System::Call 'USER32::InvalidateRect(p $saUnCardHwnd, p 0, i 1)'
+        StrCpy $saUnTmpIcon $0
+      ${EndIf}
+    ${EndIf}
+    Pop $3
+    Pop $2
+    Pop $1
+    Pop $0
+  FunctionEnd
+
+  Function un.SecretAreaBuildStyledBoxBmp
+    Push $0
+    Push $1
+    Push $2
+    Push $3
+    Push $4
+    Push $5
+    Push $6
+    Push $7
+    Push $R8
+    Push $R9
+
+    StrCpy $saUnTmpBmp 0
+    StrCpy $3 0
+    StrCpy $4 0
+    StrCpy $5 0
+    StrCpy $6 0
+    ${If} $saUnGdipToken != 0
+    ${AndIf} $R3 > 4
+    ${AndIf} $R4 > 4
+      System::Call 'gdiplus::GdipCreateBitmapFromScan0(i R3, i R4, i 0, i 0x0026200A, p 0, *p.r3) i.r5'
+      ${If} $5 == 0
+      ${AndIf} $3 != 0
+        StrCpy $5 0
+        System::Call 'gdiplus::GdipGetImageGraphicsContext(p r3, *p.r4) i.r5'
+        ${If} $5 == 0
+        ${AndIf} $4 != 0
+          System::Call 'gdiplus::GdipSetSmoothingMode(p r4, i 4)'
+          System::Call 'gdiplus::GdipGraphicsClear(p r4, i 0xFF090B18)'
+
+          StrCpy $0 6
+          ${If} $R3 < 18
+          ${OrIf} $R4 < 18
+            StrCpy $0 2
+          ${EndIf}
+          IntOp $1 $0 * 2
+          IntOp $2 $R3 - $1
+          IntOp $7 $R4 - $1
+
+          StrCpy $5 0
+          System::Call 'gdiplus::GdipCreateSolidFill(i R6, *p.r5) i.R9'
+          ${If} $R9 == 0
+          ${AndIf} $5 != 0
+            System::Call 'gdiplus::GdipFillEllipseI(p r4, p r5, i 0, i 0, i r1, i r1)'
+            System::Call 'gdiplus::GdipFillEllipseI(p r4, p r5, i r2, i 0, i r1, i r1)'
+            System::Call 'gdiplus::GdipFillEllipseI(p r4, p r5, i 0, i r7, i r1, i r1)'
+            System::Call 'gdiplus::GdipFillEllipseI(p r4, p r5, i r2, i r7, i r1, i r1)'
+            IntOp $6 $R3 - $1
+            System::Call 'gdiplus::GdipFillRectangleI(p r4, p r5, i r0, i 0, i r6, i R4)'
+            IntOp $R8 $R4 - $1
+            System::Call 'gdiplus::GdipFillRectangleI(p r4, p r5, i 0, i r0, i R3, i R8)'
+            System::Call 'gdiplus::GdipDeleteBrush(p r5)'
+          ${EndIf}
+
+          IntOp $0 $0 - 1
+          ${If} $0 < 1
+            StrCpy $0 1
+          ${EndIf}
+          IntOp $1 $0 * 2
+          IntOp $6 $R3 - 2
+          IntOp $R8 $R4 - 2
+          IntOp $2 $6 - $1
+          IntOp $2 $2 + 1
+          IntOp $7 $R8 - $1
+          IntOp $7 $7 + 1
+
+          StrCpy $5 0
+          System::Call 'gdiplus::GdipCreateSolidFill(i 0xFF171B2B, *p.r5) i.R9'
+          ${If} $R9 == 0
+          ${AndIf} $5 != 0
+            System::Call 'gdiplus::GdipFillEllipseI(p r4, p r5, i 1, i 1, i r1, i r1)'
+            System::Call 'gdiplus::GdipFillEllipseI(p r4, p r5, i r2, i 1, i r1, i r1)'
+            System::Call 'gdiplus::GdipFillEllipseI(p r4, p r5, i 1, i r7, i r1, i r1)'
+            System::Call 'gdiplus::GdipFillEllipseI(p r4, p r5, i r2, i r7, i r1, i r1)'
+            IntOp $2 $6 - $1
+            System::Call 'gdiplus::GdipFillRectangleI(p r4, p r5, i r0, i 1, i r2, i R8)'
+            IntOp $7 $R8 - $1
+            IntOp $0 $0 + 1
+            System::Call 'gdiplus::GdipFillRectangleI(p r4, p r5, i 1, i r0, i r6, i r7)'
+            System::Call 'gdiplus::GdipDeleteBrush(p r5)'
+          ${EndIf}
+
+          ${If} $R5 > 0
+            StrCpy $5 0
+            System::Call 'gdiplus::GdipCreateSolidFill(i R7, *p.r5) i.R9'
+            ${If} $R9 == 0
+            ${AndIf} $5 != 0
+              IntOp $6 $R3 - 10
+              ${If} $6 > 4
+                System::Call 'gdiplus::GdipFillRectangleI(p r4, p r5, i 5, i 0, i r6, i R5)'
+              ${Else}
+                System::Call 'gdiplus::GdipFillRectangleI(p r4, p r5, i 1, i 0, i R3, i R5)'
+              ${EndIf}
+              System::Call 'gdiplus::GdipDeleteBrush(p r5)'
+            ${EndIf}
+          ${EndIf}
+
+          System::Call 'gdiplus::GdipDeleteGraphics(p r4)'
+        ${EndIf}
+        StrCpy $6 0
+        System::Call 'gdiplus::GdipCreateHBITMAPFromBitmap(p r3, *p.r6, i 0xFF090B18) i.r5'
+        ${If} $5 == 0
+        ${AndIf} $6 != 0
+          StrCpy $saUnTmpBmp $6
+        ${EndIf}
+        System::Call 'gdiplus::GdipDisposeImage(p r3)'
+      ${EndIf}
+    ${EndIf}
+
+    Pop $R9
+    Pop $R8
+    Pop $7
+    Pop $6
+    Pop $5
+    Pop $4
+    Pop $3
+    Pop $2
+    Pop $1
+    Pop $0
+  FunctionEnd
+
+  Function un.SecretAreaRenderSidebarBitmap
+    Exch $1
+    Exch
+    Exch $0
+    Push $2
+    Push $3
+    Push $4
+    Push $5
+    Push $6
+    Push $7
+    Push $R5
+    Push $R6
+    Push $R7
+    Push $R8
+    Push $R9
+
+    StrCpy $7 0
+    StrCpy $2 0
+    StrCpy $3 0
+    StrCpy $4 0
+    StrCpy $5 0
+    StrCpy $6 0
+    ${If} $saUnGdipToken != 0
+    ${AndIf} $0 > 0
+    ${AndIf} $1 > 0
+    ${AndIf} ${FileExists} "$PLUGINSDIR\sa-sidebar.png"
+      System::Call 'gdiplus::GdipCreateBitmapFromFile(w "$PLUGINSDIR\sa-sidebar.png", *p.r2) i.r5'
+      ${If} $5 == 0
+      ${AndIf} $2 != 0
+        System::Call 'gdiplus::GdipGetImageWidth(p r2, *i.r3)'
+        System::Call 'gdiplus::GdipGetImageHeight(p r2, *i.r4)'
+        ${If} $3 > 0
+        ${AndIf} $4 > 0
+          IntOp $R5 $3 * $1
+          IntOp $R6 $0 * $4
+          ${If} $R5 > $R6
+            IntOp $R7 $4 * $0
+            IntOp $R7 $R7 / $1
+            IntOp $R8 $3 - $R7
+            IntOp $R8 $R8 / 2
+            StrCpy $R9 0
+            StrCpy $R5 $4
+          ${Else}
+            StrCpy $R7 $3
+            IntOp $R5 $3 * $1
+            IntOp $R5 $R5 / $0
+            ${If} $R5 > $4
+              StrCpy $R5 $4
+            ${EndIf}
+            StrCpy $R8 0
+            IntOp $R9 $4 - $R5
+            IntOp $R9 $R9 * 28
+            IntOp $R9 $R9 / 100
+          ${EndIf}
+
+          System::Call 'gdiplus::GdipCreateBitmapFromScan0(i r0, i r1, i 0, i 0x0026200A, p 0, *p.r5) i.r6'
+          ${If} $6 == 0
+          ${AndIf} $5 != 0
+            StrCpy $6 0
+            System::Call 'gdiplus::GdipGetImageGraphicsContext(p r5, *p.r6) i.r4'
+            ${If} $4 == 0
+            ${AndIf} $6 != 0
+              System::Call 'gdiplus::GdipGraphicsClear(p r6, i 0xFF090B18)'
+              System::Call 'gdiplus::GdipSetInterpolationMode(p r6, i 7)'
+              System::Call 'gdiplus::GdipSetPixelOffsetMode(p r6, i 4)'
+              System::Call 'gdiplus::GdipDrawImageRectRectI(p r6, p r2, i 0, i 0, i r0, i r1, i R8, i R9, i R7, i R5, i 2, p 0, p 0, p 0)'
+              System::Call 'gdiplus::GdipDeleteGraphics(p r6)'
+            ${EndIf}
+            System::Call 'gdiplus::GdipCreateHBITMAPFromBitmap(p r5, *p.r7, i 0xFF090B18) i.r6'
+            ${If} $6 != 0
+              StrCpy $7 0
+            ${EndIf}
+            System::Call 'gdiplus::GdipDisposeImage(p r5)'
+          ${EndIf}
+        ${EndIf}
+        System::Call 'gdiplus::GdipDisposeImage(p r2)'
+      ${EndIf}
+    ${EndIf}
+
+    ${If} $7 == 0
+    ${AndIf} ${FileExists} "$PLUGINSDIR\sa-sidebar.bmp"
+      System::Call 'USER32::LoadImageW(p 0, w "$PLUGINSDIR\sa-sidebar.bmp", i ${IMAGE_BITMAP}, i r0, i r1, i ${SA_LR_LOADFROMFILE}) p.r7'
+    ${EndIf}
+
+    StrCpy $saUnTmpBmp $7
+    Pop $R9
+    Pop $R8
+    Pop $R7
+    Pop $R6
+    Pop $R5
+    Pop $7
+    Pop $6
+    Pop $5
+    Pop $4
+    Pop $3
+    Pop $2
+    Pop $0
+    Pop $1
+    Push $saUnTmpBmp
+  FunctionEnd
+
+  Function un.SecretAreaCleanupPageGdi
+    StrCpy $saUnSoundToggleBtn 0
+    !insertmacro _SA_UN_FREE_BMP $saUnTempBmp1
+    !insertmacro _SA_UN_FREE_BMP $saUnTempBmp2
+    !insertmacro _SA_UN_FREE_BMP $saUnTempBmp3
+    !insertmacro _SA_UN_FREE_BMP $saUnTempBmp4
+    !insertmacro _SA_UN_FREE_BMP $saUnTempBmp5
+
+    !insertmacro _SA_UN_FREE_ICO $saUnTempIcon0
+    !insertmacro _SA_UN_FREE_ICO $saUnTempIcon1
+    !insertmacro _SA_UN_FREE_ICO $saUnTempIcon2
+    !insertmacro _SA_UN_FREE_ICO $saUnTempIcon3
+    !insertmacro _SA_UN_FREE_ICO $saUnTempIcon4
+  FunctionEnd
+
   Function un.SecretAreaUnGuiInit
+    Call un.SecretAreaEnsureAssets
+
+    StrCpy $saUnReducedMotion "0"
+    StrCpy $0 1
+    System::Call 'USER32::SystemParametersInfoW(i ${SA_SPI_GETCLIENTAREAANIMATION}, i 0, *i 1 .r0, i 0) i.r1'
+    ${If} $1 != 0
+    ${AndIf} $0 == 0
+      StrCpy $saUnReducedMotion "1"
+    ${EndIf}
+
+    StrCpy $saUnGdipToken 0
+    StrCpy $2 0
+    System::Call '*(i 1, p 0, i 0, i 0) p.r1'
+    ${If} $1 != 0
+      System::Call 'gdiplus::GdiplusStartup(*p.r2, p r1, p 0) i.r0'
+      System::Free $1
+      ${If} $0 == 0
+      ${AndIf} $2 != 0
+        StrCpy $saUnGdipToken $2
+      ${EndIf}
+    ${EndIf}
+
     System::Call 'dwmapi::DwmSetWindowAttribute(p $HWNDPARENT, i 20, *i 1, i 4) i.r0'
     ${If} $0 != 0
       System::Call 'dwmapi::DwmSetWindowAttribute(p $HWNDPARENT, i 19, *i 1, i 4)'
     ${EndIf}
 
-    CreateFont $saUnBoldFont "$(^Font)" "9" "700"
-    SetCtlColors $HWNDPARENT "F5F3FF" "090B18"
-    SetCtlColors $mui.Header.Background "" "171B2B"
-    SetCtlColors $mui.Header.Text "F5F3FF" "transparent"
-    SendMessage $mui.Header.Text ${WM_SETFONT} $saUnBoldFont 0
-    SetCtlColors $mui.Header.SubText "C4B5FD" "transparent"
-    SetCtlColors $mui.Branding.Text "9D7BFF" "090B18"
+    CreateFont $saUnTitleFont "$(^Font)" "12" "700"
+    CreateFont $saUnCardTitleFont "$(^Font)" "10" "700"
+    CreateFont $saUnBoldFont "$(^Font)" "8" "700"
+    CreateFont $saUnSmallFont "$(^Font)" "8" "400"
 
+    !insertmacro SA_MapRect $HWNDPARENT 0 0 456 246
+    StrCpy $R5 $R3
+    StrCpy $R6 $R4
+
+    ${If} $R5 > 100
+    ${AndIf} $R6 > 100
+      System::Call '*(i,i,i,i) p.r1'
+      System::Call '*(i,i,i,i) p.r2'
+      ${If} $1 != 0
+      ${AndIf} $2 != 0
+        System::Call 'USER32::GetWindowRect(p $HWNDPARENT, p r1)'
+        System::Call 'USER32::GetClientRect(p $HWNDPARENT, p r2)'
+        System::Call '*$1(i.r3, i.r4, i.r5, i.r6)'
+        System::Call '*$2(i, i, i.r7, i.r8)'
+
+        IntOp $5 $5 - $3
+        IntOp $6 $6 - $4
+        IntOp $7 $5 - $7
+        IntOp $8 $6 - $8
+        IntOp $R7 $R5 + $7
+        IntOp $R8 $R6 + $8
+
+        IntOp $5 $5 - $R7
+        IntOp $5 $5 / 2
+        IntOp $3 $3 + $5
+        IntOp $6 $6 - $R8
+        IntOp $6 $6 / 2
+        IntOp $4 $4 + $6
+        ${If} $3 < 16
+          StrCpy $3 16
+        ${EndIf}
+        ${If} $4 < 16
+          StrCpy $4 16
+        ${EndIf}
+        System::Call 'USER32::SetWindowPos(p $HWNDPARENT, p 0, i r3, i r4, i R7, i R8, i 0x0014)'
+      ${EndIf}
+      ${If} $1 != 0
+        System::Free $1
+      ${EndIf}
+      ${If} $2 != 0
+        System::Free $2
+      ${EndIf}
+    ${EndIf}
+
+    SetCtlColors $HWNDPARENT "F5F3FF" "090B18"
+
+    !insertmacro SA_MapRect $HWNDPARENT 0 0 178 246
+    StrCpy $R7 $R3
+    StrCpy $R8 $R4
+    ${If} $(^RTL) == 1
+      IntOp $R1 $R5 - $R7
+    ${Else}
+      StrCpy $R1 0
+    ${EndIf}
+
+    System::Call 'USER32::CreateWindowExW(i ${SA_WS_EX_NOINHERITLAYOUT}, w "STATIC", w "", i ${WS_CHILD}|${WS_VISIBLE}|${SA_SS_BITMAP}, i R1, i 0, i R7, i R8, p $HWNDPARENT, p 2001, p 0, p 0) p.s'
+    Pop $saUnSidebarCtrl
+    Push $R7
+    Push $R8
+    Call un.SecretAreaRenderSidebarBitmap
+    Pop $saUnSidebarBmp
+    ${If} $saUnSidebarCtrl != 0
+      ${If} $saUnSidebarBmp != 0
+        SendMessage $saUnSidebarCtrl ${STM_SETIMAGE} ${IMAGE_BITMAP} $saUnSidebarBmp
+      ${Else}
+        SetCtlColors $saUnSidebarCtrl "" "090B18"
+      ${EndIf}
+    ${EndIf}
+
+    ${If} $(^RTL) == 1
+      IntOp $R1 $R5 - $R7
+      IntOp $R1 $R1 - 1
+    ${Else}
+      StrCpy $R1 $R7
+    ${EndIf}
+    System::Call 'USER32::CreateWindowExW(i 0, w "STATIC", w "", i ${WS_CHILD}|${WS_VISIBLE}, i R1, i 0, i 1, i R8, p $HWNDPARENT, p 2002, p 0, p 0) p.s'
+    Pop $saUnDividerCtrl
+    ${If} $saUnDividerCtrl != 0
+      SetCtlColors $saUnDividerCtrl "7000FF" "7000FF"
+    ${EndIf}
+
+    !insertmacro SA_MapRightRect $HWNDPARENT 178 0 278 38
+    SetCtlColors $mui.Header.Background "" "171B2B"
+    System::Call 'USER32::GetWindowLongW(p $mui.Header.Background, i -16) i.r0'
+    IntOp $0 $0 | ${SA_WS_CLIPSIBLINGS}
+    System::Call 'USER32::SetWindowLongW(p $mui.Header.Background, i -16, i r0)'
+    System::Call 'USER32::SetWindowPos(p $mui.Header.Background, p 1, i R1, i R2, i R3, i R4, i 0x0010)'
+
+    StrCpy $R2 $R4
+    System::Call 'USER32::CreateWindowExW(i 0, w "STATIC", w "", i ${WS_CHILD}|${WS_VISIBLE}|${SA_WS_CLIPSIBLINGS}, i R1, i R2, i R3, i 1, p $HWNDPARENT, p 2003, p 0, p 0) p.s'
+    Pop $saUnHeaderAccentCtrl
+    ${If} $saUnHeaderAccentCtrl != 0
+      SetCtlColors $saUnHeaderAccentCtrl "7000FF" "7000FF"
+      System::Call 'USER32::SetWindowPos(p $saUnHeaderAccentCtrl, p 0, i 0, i 0, i 0, i 0, i 0x0013)'
+    ${EndIf}
+
+    !insertmacro SA_MapRightRect $HWNDPARENT 188 9 20 20
+    SetCtlColors $mui.Header.Image "" "171B2B"
+    System::Call 'USER32::SetWindowPos(p $mui.Header.Image, p 0, i R1, i R2, i R3, i R4, i 0x0010)'
+    System::Call 'USER32::GetWindowLongW(p $mui.Header.Image, i -16) i.r0'
+    IntOp $0 $0 & 0xFFFFFFE0
+    IntOp $0 $0 | ${SA_SS_ICON}
+    IntOp $0 $0 | ${SA_SS_CENTERIMAGE}
+    IntOp $0 $0 | ${SA_WS_CLIPSIBLINGS}
+    System::Call 'USER32::SetWindowLongW(p $mui.Header.Image, i -16, i r0)'
+    System::Call 'USER32::SetWindowPos(p $mui.Header.Image, p 0, i 0, i 0, i 0, i 0, i 0x0033)'
+
+    !insertmacro SA_MapRightRect $HWNDPARENT 214 11 234 16
+    SetCtlColors $mui.Header.Text "F5F3FF" "171B2B"
+    SendMessage $mui.Header.Text ${WM_SETFONT} $saUnCardTitleFont 0
+    Push $mui.Header.Text
+    Call un.SecretAreaEnableSingleLineLabel
+    System::Call 'USER32::SetWindowPos(p $mui.Header.Text, p 0, i R1, i R2, i R3, i R4, i 0x0010)'
+
+    Call un.SecretAreaHideHeaderSubText
+
+    ShowWindow $mui.Line.Standard ${SW_HIDE}
+    ShowWindow $mui.Line.FullWindow ${SW_HIDE}
+
+    GetDlgItem $1 $HWNDPARENT 1018
+    ${If} $1 != 0
+      !insertmacro SA_MapRightRect $HWNDPARENT 186 44 262 166
+      System::Call 'USER32::SetWindowPos(p r1, p 0, i R1, i R2, i R3, i R4, i 0x0014)'
+    ${EndIf}
+
+    !insertmacro SA_MapRightRect $HWNDPARENT 178 215 278 1
+    System::Call 'USER32::CreateWindowExW(i 0, w "STATIC", w "", i ${WS_CHILD}|${WS_VISIBLE}, i R1, i R2, i R3, i 1, p $HWNDPARENT, p 2004, p 0, p 0) p.s'
+    Pop $saUnFooterDividerCtrl
+    ${If} $saUnFooterDividerCtrl != 0
+      SetCtlColors $saUnFooterDividerCtrl "171B2B" "171B2B"
+    ${EndIf}
+
+    !insertmacro SA_MapRightRect $HWNDPARENT 186 225 108 12
+    SetCtlColors $mui.Branding.Text "9D7BFF" "090B18"
+    System::Call 'USER32::SetWindowPos(p $mui.Branding.Text, p 0, i R1, i R2, i R3, i R4, i 0x0014)'
+    ShowWindow $mui.Branding.Background ${SW_HIDE}
+
+    !insertmacro SA_MapRightRect $HWNDPARENT 296 223 49 16
+    System::Call 'USER32::SetWindowPos(p $mui.Button.Back, p 0, i R1, i R2, i R3, i R4, i 0x0014)'
     System::Call 'UXTHEME::SetWindowTheme(p $mui.Button.Back, w "DarkMode_Explorer", p 0)'
+
+    !insertmacro SA_MapRightRect $HWNDPARENT 349 223 49 16
+    System::Call 'USER32::SetWindowPos(p $mui.Button.Next, p 0, i R1, i R2, i R3, i R4, i 0x0014)'
     System::Call 'UXTHEME::SetWindowTheme(p $mui.Button.Next, w "DarkMode_Explorer", p 0)'
+    SendMessage $mui.Button.Next ${WM_SETFONT} $saUnBoldFont 0
+
+    !insertmacro SA_MapRightRect $HWNDPARENT 402 223 49 16
+    System::Call 'USER32::SetWindowPos(p $mui.Button.Cancel, p 0, i R1, i R2, i R3, i R4, i 0x0014)'
     System::Call 'UXTHEME::SetWindowTheme(p $mui.Button.Cancel, w "DarkMode_Explorer", p 0)'
+
+    Call un.SecretAreaStartAmbientMusic
+  FunctionEnd
+
+  Function un.onGUIEnd
+    Call un.SecretAreaStopAmbientMusic
+    Call un.SecretAreaCleanupPageGdi
+    ${If} $saUnSidebarBmp != 0
+      System::Call 'GDI32::DeleteObject(p $saUnSidebarBmp)'
+      StrCpy $saUnSidebarBmp 0
+    ${EndIf}
+    ${If} $saUnFinishHaloBmp != 0
+      System::Call 'GDI32::DeleteObject(p $saUnFinishHaloBmp)'
+      StrCpy $saUnFinishHaloBmp 0
+    ${EndIf}
+    ${If} $saUnHeaderIcon != 0
+      System::Call 'USER32::DestroyIcon(p $saUnHeaderIcon)'
+      StrCpy $saUnHeaderIcon 0
+    ${EndIf}
+    ${If} $saUnTitleFont != 0
+      System::Call 'GDI32::DeleteObject(p $saUnTitleFont)'
+      StrCpy $saUnTitleFont 0
+    ${EndIf}
+    ${If} $saUnCardTitleFont != 0
+      System::Call 'GDI32::DeleteObject(p $saUnCardTitleFont)'
+      StrCpy $saUnCardTitleFont 0
+    ${EndIf}
+    ${If} $saUnBoldFont != 0
+      System::Call 'GDI32::DeleteObject(p $saUnBoldFont)'
+      StrCpy $saUnBoldFont 0
+    ${EndIf}
+    ${If} $saUnSmallFont != 0
+      System::Call 'GDI32::DeleteObject(p $saUnSmallFont)'
+      StrCpy $saUnSmallFont 0
+    ${EndIf}
+    ${If} $saUnGdipToken != 0
+      System::Call 'gdiplus::GdiplusShutdown(p $saUnGdipToken)'
+      StrCpy $saUnGdipToken 0
+    ${EndIf}
+  FunctionEnd
+
+  Function un.SecretAreaUnWelcomeShow
+    Call un.SecretAreaEnsureAssets
+    Call un.SecretAreaCleanupPageGdi
+
+    !insertmacro MUI_HEADER_TEXT "$(SA_UN_WELCOME_TITLE)" ""
+    Push "$PLUGINSDIR\sa-welcome.ico"
+    Call un.SecretAreaSetHeaderIcon
+    Push "$(SA_UN_WELCOME_TITLE)"
+    Call un.SecretAreaSetHeaderTitle
+    Call un.SecretAreaHideHeaderSubText
+
+    ${If} $hasPerUserInstallation == "1"
+    ${AndIf} $hasPerMachineInstallation == "1"
+      SendMessage $mui.Button.Next ${WM_SETTEXT} 0 "STR:$(^NextBtn)"
+    ${Else}
+      SendMessage $mui.Button.Next ${WM_SETTEXT} 0 "STR:$(SA_UN_NEXT_BTN)"
+    ${EndIf}
+
+    nsDialogs::Create 1018
+    Pop $saUnDlg
+    ${If} $saUnDlg == error
+      Abort
+    ${EndIf}
+    SetCtlColors $saUnDlg "F5F3FF" "090B18"
+
+    Push $saUnDlg
+    Call un.SecretAreaMeasureClient
+
+    IntOp $saUnBoxY $saUnDlgH * 20
+    IntOp $saUnBoxY $saUnBoxY / 1000
+    IntOp $saUnBoxH $saUnDlgH * 210
+    IntOp $saUnBoxH $saUnBoxH / 1000
+    IntOp $saUnIconPx $saUnBoxH * 52
+    IntOp $saUnIconPx $saUnIconPx / 100
+    ${If} $saUnIconPx < 20
+      StrCpy $saUnIconPx 20
+    ${EndIf}
+    ${If} $saUnIconPx > 32
+      StrCpy $saUnIconPx 32
+    ${EndIf}
+
+    StrCpy $R1 $saUnPadPx
+    IntOp $R2 $saUnBoxH - $saUnIconPx
+    IntOp $R2 $R2 / 2
+    IntOp $R2 $saUnBoxY + $R2
+
+    ${NSD_CreateIcon} 0u 0u 18u 18u ""
+    Pop $saUnCardHwnd
+    SetCtlColors $saUnCardHwnd "" "171B2B"
+    System::Call 'USER32::SetWindowPos(p $saUnCardHwnd, p 0, i $R1, i $R2, i $saUnIconPx, i $saUnIconPx, i 0x0010)'
+    StrCpy $saUnTmpIconPath "$PLUGINSDIR\sa-welcome.ico"
+    Call un.SecretAreaLoadCardIcon
+    StrCpy $saUnTempIcon0 $saUnTmpIcon
+
+    IntOp $R1 $saUnPadPx + $saUnIconPx
+    IntOp $R1 $R1 + $saUnPadPx
+    IntOp $R3 $saUnUsableW - $R1
+    IntOp $R3 $R3 - $saUnPadPx
+    IntOp $R2 $saUnBoxH - 18
+    IntOp $R2 $R2 / 2
+    IntOp $R2 $saUnBoxY + $R2
+    StrCpy $R4 18
+    ${NSD_CreateLabel} 0u 0u 40u 18u "$(SA_UN_WELCOME_HERO)"
+    Pop $0
+    SendMessage $0 ${WM_SETFONT} $saUnCardTitleFont 0
+    SetCtlColors $0 "F5F3FF" "171B2B"
+    Push $0
+    Call un.SecretAreaEnableSingleLineLabel
+    System::Call 'USER32::SetWindowPos(p $0, p 0, i $R1, i $R2, i $R3, i $R4, i 0x0010)'
+
+    ${NSD_CreateBitmap} 0u 0u 40u 20u ""
+    Pop $saUnCardHwnd
+    Call un.SecretAreaPrepBoxBitmapStyle
+    StrCpy $R3 $saUnUsableW
+    StrCpy $R4 $saUnBoxH
+    StrCpy $R5 2
+    StrCpy $R6 0xFF7000FF
+    StrCpy $R7 0xFFFFC000
+    Call un.SecretAreaBuildStyledBoxBmp
+    StrCpy $saUnTempBmp1 $saUnTmpBmp
+    ${If} $saUnTempBmp1 != 0
+      SendMessage $saUnCardHwnd ${STM_SETIMAGE} ${IMAGE_BITMAP} $saUnTempBmp1
+    ${EndIf}
+    System::Call 'USER32::SetWindowPos(p $saUnCardHwnd, p 1, i 0, i $saUnBoxY, i $saUnUsableW, i $saUnBoxH, i 0x0010)'
+
+    !insertmacro SA_UnRenderFeatureCard 0 280 230 "$PLUGINSDIR\sa-launcher.ico"  "$(SA_UN_FEAT_FILES)"     $saUnTempBmp2 $saUnTempIcon1
+    !insertmacro SA_UnRenderFeatureCard 1 280 230 "$PLUGINSDIR\sa-downloads.ico" "$(SA_UN_FEAT_SHORTCUTS)" $saUnTempBmp3 $saUnTempIcon2
+    !insertmacro SA_UnRenderFeatureCard 0 550 230 "$PLUGINSDIR\sa-settings.ico"  "$(SA_UN_FEAT_REGISTRY)"  $saUnTempBmp4 $saUnTempIcon3
+    !insertmacro SA_UnRenderFeatureCard 1 550 230 "$PLUGINSDIR\sa-hardware.ico"  "$(SA_UN_FEAT_CACHE)"     $saUnTempBmp5 $saUnTempIcon4
+
+    IntOp $R2 $saUnDlgH * 912
+    IntOp $R2 $R2 / 1000
+    IntOp $R3 $saUnUsableW - 84
+    IntOp $R4 $saUnDlgH * 88
+    IntOp $R4 $R4 / 1000
+    ${NSD_CreateLabel} 0u 0u 40u 14u "$(SA_UN_WELCOME_INFO)"
+    Pop $0
+    SendMessage $0 ${WM_SETFONT} $saUnSmallFont 0
+    SetCtlColors $0 "9D7BFF" "090B18"
+    Push $0
+    Call un.SecretAreaEnableSingleLineLabel
+    System::Call 'USER32::SetWindowPos(p $0, p 0, i 0, i $R2, i $R3, i $R4, i 0x0010)'
+
+    Push $R2
+    Push $R4
+    Call un.SecretAreaCreateSoundToggle
+
+    nsDialogs::SetRTL $(^RTL)
+    Push "$PLUGINSDIR\sa-step.wav"
+    Call un.SecretAreaPlaySound
+    nsDialogs::Show
+  FunctionEnd
+
+  Function un.SecretAreaUnWelcomeLeave
+    Call un.SecretAreaPlayClick
+    Call un.SecretAreaCleanupPageGdi
+  FunctionEnd
+
+  Function un.SecretAreaUnInstallModeShow
+    Call un.SecretAreaEnsureAssets
+    Call un.SecretAreaCleanupPageGdi
+
+    Push "$PLUGINSDIR\sa-install.ico"
+    Call un.SecretAreaSetHeaderIcon
+    Push "$(SA_UN_MODE_HEADER_TITLE)"
+    Call un.SecretAreaSetHeaderTitle
+    Call un.SecretAreaHideHeaderSubText
+    SendMessage $mui.Button.Next ${WM_SETTEXT} 0 "STR:$(SA_UN_NEXT_BTN)"
+
+    SetCtlColors $MultiUser.InstallModePage "F5F3FF" "090B18"
+
+    Push $MultiUser.InstallModePage
+    Call un.SecretAreaSnapPageTo1018
+    Push $MultiUser.InstallModePage
+    Call un.SecretAreaMeasureClient
+
+    IntOp $R4 $saUnDlgH * 150
+    IntOp $R4 $R4 / 1000
+    System::Call 'USER32::SetWindowPos(p $MultiUser.InstallModePage.Text, p 0, i 0, i 0, i $saUnUsableW, i $R4, i 0x0010)'
+    SetCtlColors $MultiUser.InstallModePage.Text "C4B5FD" "090B18"
+    Push $MultiUser.InstallModePage.Text
+    Call un.SecretAreaEnableNoPrefix
+
+    IntOp $saUnBoxY $saUnDlgH * 170
+    IntOp $saUnBoxY $saUnBoxY / 1000
+    IntOp $saUnBoxH $saUnDlgH * 720
+    IntOp $saUnBoxH $saUnBoxH / 1000
+    StrCpy $R1 $saUnPadPx
+    IntOp $R3 $saUnUsableW - $saUnPadPx
+    IntOp $R3 $R3 - $saUnPadPx
+
+    IntOp $R2 $saUnBoxH * 10
+    IntOp $R2 $R2 / 100
+    IntOp $R2 $saUnBoxY + $R2
+    IntOp $R4 $saUnBoxH * 16
+    IntOp $R4 $R4 / 100
+    System::Call 'USER32::SetWindowPos(p $MultiUser.InstallModePage.AllUsers, p 0, i $R1, i $R2, i $R3, i $R4, i 0x0010)'
+    System::Call 'UXTHEME::SetWindowTheme(p $MultiUser.InstallModePage.AllUsers, w " ", w " ")'
+    SetCtlColors $MultiUser.InstallModePage.AllUsers "F5F3FF" "171B2B"
+
+    IntOp $R2 $saUnBoxH * 30
+    IntOp $R2 $R2 / 100
+    IntOp $R2 $saUnBoxY + $R2
+    System::Call 'USER32::SetWindowPos(p $MultiUser.InstallModePage.CurrentUser, p 0, i $R1, i $R2, i $R3, i $R4, i 0x0010)'
+    System::Call 'UXTHEME::SetWindowTheme(p $MultiUser.InstallModePage.CurrentUser, w " ", w " ")'
+    SetCtlColors $MultiUser.InstallModePage.CurrentUser "F5F3FF" "171B2B"
+
+    IntOp $R2 $saUnBoxH * 52
+    IntOp $R2 $R2 / 100
+    IntOp $R2 $saUnBoxY + $R2
+    IntOp $R4 $saUnBoxH * 42
+    IntOp $R4 $R4 / 100
+    System::Call 'USER32::SetWindowPos(p $RadioButtonLabel1, p 0, i $R1, i $R2, i $R3, i $R4, i 0x0010)'
+    SetCtlColors $RadioButtonLabel1 "FFC000" "171B2B"
+    Push $RadioButtonLabel1
+    Call un.SecretAreaEnableNoPrefix
+
+    ${NSD_CreateBitmap} 0u 0u 40u 20u ""
+    Pop $saUnCardHwnd
+    Call un.SecretAreaPrepBoxBitmapStyle
+    StrCpy $R3 $saUnUsableW
+    StrCpy $R4 $saUnBoxH
+    StrCpy $R5 2
+    StrCpy $R6 0xFF7000FF
+    StrCpy $R7 0xFFFFC000
+    Call un.SecretAreaBuildStyledBoxBmp
+    StrCpy $saUnTempBmp1 $saUnTmpBmp
+    ${If} $saUnTempBmp1 != 0
+      SendMessage $saUnCardHwnd ${STM_SETIMAGE} ${IMAGE_BITMAP} $saUnTempBmp1
+    ${EndIf}
+    System::Call 'USER32::SetWindowPos(p $saUnCardHwnd, p 1, i 0, i $saUnBoxY, i $saUnUsableW, i $saUnBoxH, i 0x0010)'
+
+    nsDialogs::SetRTL $(^RTL)
+    Push "$PLUGINSDIR\sa-step.wav"
+    Call un.SecretAreaPlaySound
+  FunctionEnd
+
+  Function un.SecretAreaStyleUnInstFilesPage
+    Call un.SecretAreaEnsureAssets
+    Call un.SecretAreaCleanupPageGdi
+
+    !insertmacro MUI_HEADER_TEXT "$(SA_UN_PROGRESS_H_TITLE)" ""
+    Push "$PLUGINSDIR\sa-progress.ico"
+    Call un.SecretAreaSetHeaderIcon
+
+    ${If} $mui.Header.Background != 0
+      System::Call 'USER32::GetWindowLongW(p $mui.Header.Background, i -16) i.r0'
+      IntOp $0 $0 | ${SA_WS_CLIPSIBLINGS}
+      System::Call 'USER32::SetWindowLongW(p $mui.Header.Background, i -16, i r0)'
+      System::Call 'USER32::SetWindowPos(p $mui.Header.Background, p 1, i 0, i 0, i 0, i 0, i 0x0013)'
+    ${EndIf}
+
+    SendMessage $mui.Header.Text ${WM_SETTEXT} 0 "STR:$(SA_PROGRESS_BRAND_TITLE)"
+    SetCtlColors $mui.Header.Text "F5F3FF" "171B2B"
+    SendMessage $mui.Header.Text ${WM_SETFONT} $saUnCardTitleFont 0
+    EnableWindow $mui.Header.Text 1
+    ShowWindow $mui.Header.Text ${SW_SHOW}
+    Push $mui.Header.Text
+    Call un.SecretAreaEnableSingleLineLabel
+    !insertmacro SA_MapRightRect $HWNDPARENT 214 3 234 15
+    System::Call 'USER32::SetWindowPos(p $mui.Header.Text, p 0, i R1, i R2, i R3, i R4, i 0x0010)'
+    System::Call 'USER32::InvalidateRect(p $mui.Header.Text, p 0, i 1)'
+
+    ${If} $mui.Header.SubText != 0
+      SendMessage $mui.Header.SubText ${WM_SETTEXT} 0 "STR:$(SA_UN_PROGRESS_H_TITLE)"
+      SetCtlColors $mui.Header.SubText "C4B5FD" "171B2B"
+      SendMessage $mui.Header.SubText ${WM_SETFONT} $saUnSmallFont 0
+      EnableWindow $mui.Header.SubText 1
+      ShowWindow $mui.Header.SubText ${SW_SHOW}
+      Push $mui.Header.SubText
+      Call un.SecretAreaEnableSingleLineLabel
+      !insertmacro SA_MapRightRect $HWNDPARENT 214 19 234 15
+      System::Call 'USER32::SetWindowPos(p $mui.Header.SubText, p 0, i R1, i R2, i R3, i R4, i 0x0010)'
+      System::Call 'USER32::InvalidateRect(p $mui.Header.SubText, p 0, i 1)'
+    ${EndIf}
+
+    ${If} $mui.Header.Image != 0
+      System::Call 'USER32::SetWindowPos(p $mui.Header.Image, p 0, i 0, i 0, i 0, i 0, i 0x0013)'
+      System::Call 'USER32::InvalidateRect(p $mui.Header.Image, p 0, i 1)'
+    ${EndIf}
+
+    EnableWindow $mui.Button.Back 0
+    EnableWindow $mui.Button.Next 0
+    SendMessage $mui.Button.Next ${WM_SETTEXT} 0 "STR:$(^NextBtn)"
+    SendMessage $mui.Button.Next ${SA_BM_SETSTYLE} 0 1
+
+    ${If} $mui.InstFilesPage == 0
+      Return
+    ${EndIf}
+
+    SetCtlColors $mui.InstFilesPage "F5F3FF" "090B18"
+
+    Push $mui.InstFilesPage
+    Call un.SecretAreaSnapPageTo1018
+    Push $mui.InstFilesPage
+    Call un.SecretAreaMeasureClient
+
+    ${If} $mui.InstFilesPage.Text != 0
+      ShowWindow $mui.InstFilesPage.Text ${SW_HIDE}
+    ${EndIf}
+
+    ; Clean up any previously injected cards if page re-enters
+    GetDlgItem $0 $mui.InstFilesPage 3001
+    ${If} $0 != 0
+      System::Call 'USER32::DestroyWindow(p r0)'
+    ${EndIf}
+    GetDlgItem $0 $mui.InstFilesPage 3002
+    ${If} $0 != 0
+      System::Call 'USER32::DestroyWindow(p r0)'
+    ${EndIf}
+    GetDlgItem $0 $mui.InstFilesPage 3003
+    ${If} $0 != 0
+      System::Call 'USER32::DestroyWindow(p r0)'
+    ${EndIf}
+    GetDlgItem $0 $mui.InstFilesPage 3006
+    ${If} $0 != 0
+      System::Call 'USER32::DestroyWindow(p r0)'
+    ${EndIf}
+    GetDlgItem $0 $mui.InstFilesPage 3007
+    ${If} $0 != 0
+      System::Call 'USER32::DestroyWindow(p r0)'
+    ${EndIf}
+
+    IntOp $saUnBoxY $saUnDlgH * 20
+    IntOp $saUnBoxY $saUnBoxY / 1000
+    IntOp $saUnBoxH $saUnDlgH * 380
+    IntOp $saUnBoxH $saUnBoxH / 1000
+    IntOp $saUnIconPx $saUnBoxH * 28
+    IntOp $saUnIconPx $saUnIconPx / 100
+    ${If} $saUnIconPx < 20
+      StrCpy $saUnIconPx 20
+    ${EndIf}
+    ${If} $saUnIconPx > 32
+      StrCpy $saUnIconPx 32
+    ${EndIf}
+
+    StrCpy $R1 $saUnPadPx
+    IntOp $R2 $saUnBoxH * 16
+    IntOp $R2 $R2 / 100
+    IntOp $R2 $saUnBoxY + $R2
+    System::Call 'USER32::CreateWindowExW(i 0, w "STATIC", w "", i ${WS_CHILD}|${WS_VISIBLE}|${SA_WS_CLIPSIBLINGS}|${SA_SS_ICON}|${SA_SS_CENTERIMAGE}, i $R1, i $R2, i $saUnIconPx, i $saUnIconPx, p $mui.InstFilesPage, p 3002, p 0, p 0) p.s'
+    Pop $saUnCardHwnd
+    ${If} $saUnCardHwnd != 0
+      SetCtlColors $saUnCardHwnd "" "171B2B"
+      StrCpy $saUnTmpIconPath "$PLUGINSDIR\sa-progress.ico"
+      Call un.SecretAreaLoadCardIcon
+      StrCpy $saUnTempIcon0 $saUnTmpIcon
+    ${EndIf}
+
+    IntOp $R1 $saUnPadPx + $saUnIconPx
+    IntOp $R1 $R1 + $saUnPadPx
+    IntOp $R3 $saUnUsableW - $R1
+    IntOp $R3 $R3 - $saUnPadPx
+    StrCpy $1 "$(SA_UN_PROGRESS_CARD_TITLE)"
+    System::Call 'USER32::CreateWindowExW(i 0, w "STATIC", w r1, i ${WS_CHILD}|${WS_VISIBLE}|${SA_WS_CLIPSIBLINGS}|${SA_SS_NOPREFIX}|${SA_SS_CENTERIMAGE}|${SA_SS_ENDELLIPSIS}, i $R1, i $R2, i $R3, i $saUnIconPx, p $mui.InstFilesPage, p 3003, p 0, p 0) p.s'
+    Pop $0
+    ${If} $0 != 0
+      SendMessage $0 ${WM_SETFONT} $saUnCardTitleFont 0
+      SetCtlColors $0 "F5F3FF" "171B2B"
+    ${EndIf}
+
+    StrCpy $R1 $saUnPadPx
+    IntOp $R3 $saUnUsableW - $saUnPadPx
+    IntOp $R3 $R3 - $saUnPadPx
+    IntOp $R2 $saUnBoxH * 58
+    IntOp $R2 $R2 / 100
+    IntOp $R2 $saUnBoxY + $R2
+    IntOp $R4 $saUnBoxH * 22
+    IntOp $R4 $R4 / 100
+    ${If} $mui.InstFilesPage.ProgressBar != 0
+      System::Call 'USER32::GetWindowLongW(p $mui.InstFilesPage.ProgressBar, i -16) i.r0'
+      IntOp $0 $0 | ${SA_WS_CLIPSIBLINGS}
+      System::Call 'USER32::SetWindowLongW(p $mui.InstFilesPage.ProgressBar, i -16, i r0)'
+      System::Call 'USER32::SetWindowPos(p $mui.InstFilesPage.ProgressBar, p 0, i $R1, i $R2, i $R3, i $R4, i 0x0010)'
+      System::Call 'UXTHEME::SetWindowTheme(p $mui.InstFilesPage.ProgressBar, w " ", w " ")'
+      SendMessage $mui.InstFilesPage.ProgressBar ${SA_PBM_SETBARCOLOR} 0 0x00FF2CB5
+      SendMessage $mui.InstFilesPage.ProgressBar ${SA_PBM_SETBKCOLOR} 0 0x00180B09
+    ${EndIf}
+
+    System::Call 'USER32::CreateWindowExW(i 0, w "STATIC", w "", i ${WS_CHILD}|${WS_VISIBLE}|${SA_WS_CLIPSIBLINGS}|${SA_SS_BITMAP}|${SA_SS_REALSIZECONTROL}, i 0, i $saUnBoxY, i $saUnUsableW, i $saUnBoxH, p $mui.InstFilesPage, p 3001, p 0, p 0) p.s'
+    Pop $saUnCardHwnd
+    StrCpy $R3 $saUnUsableW
+    StrCpy $R4 $saUnBoxH
+    StrCpy $R5 2
+    StrCpy $R6 0xFF7000FF
+    StrCpy $R7 0xFFFFC000
+    Call un.SecretAreaBuildStyledBoxBmp
+    StrCpy $saUnTempBmp1 $saUnTmpBmp
+    ${If} $saUnCardHwnd != 0
+    ${AndIf} $saUnTempBmp1 != 0
+      SendMessage $saUnCardHwnd ${STM_SETIMAGE} ${IMAGE_BITMAP} $saUnTempBmp1
+      System::Call 'USER32::SetWindowPos(p $saUnCardHwnd, p 1, i 0, i $saUnBoxY, i $saUnUsableW, i $saUnBoxH, i 0x0010)'
+    ${EndIf}
+
+    GetDlgItem $0 $mui.InstFilesPage 3002
+    ${If} $0 != 0
+      System::Call 'USER32::SetWindowPos(p r0, p 0, i 0, i 0, i 0, i 0, i 0x0013)'
+      System::Call 'USER32::InvalidateRect(p r0, p 0, i 1)'
+    ${EndIf}
+    GetDlgItem $0 $mui.InstFilesPage 3003
+    ${If} $0 != 0
+      System::Call 'USER32::SetWindowPos(p r0, p 0, i 0, i 0, i 0, i 0, i 0x0013)'
+      System::Call 'USER32::InvalidateRect(p r0, p 0, i 1)'
+    ${EndIf}
+    ${If} $mui.InstFilesPage.ProgressBar != 0
+      System::Call 'USER32::SetWindowPos(p $mui.InstFilesPage.ProgressBar, p 0, i 0, i 0, i 0, i 0, i 0x0013)'
+    ${EndIf}
+
+    IntOp $saUnBoxY $saUnDlgH * 425
+    IntOp $saUnBoxY $saUnBoxY / 1000
+    IntOp $saUnBoxH $saUnDlgH * 145
+    IntOp $saUnBoxH $saUnBoxH / 1000
+
+    StrCpy $R1 $saUnPadPx
+    IntOp $R2 $saUnBoxH * 24
+    IntOp $R2 $R2 / 100
+    IntOp $R2 $saUnBoxY + $R2
+    IntOp $R3 $saUnUsableW * 62
+    IntOp $R3 $R3 / 100
+    IntOp $R4 $saUnBoxH * 52
+    IntOp $R4 $R4 / 100
+    StrCpy $1 "$(SA_UN_TARGET_PREFIX) $INSTDIR"
+    System::Call 'USER32::CreateWindowExW(i 0, w "STATIC", w r1, i ${WS_CHILD}|${WS_VISIBLE}|${SA_WS_CLIPSIBLINGS}|${SA_SS_PATHELLIPSIS}|${SA_SS_NOPREFIX}|${SA_SS_CENTERIMAGE}, i $R1, i $R2, i $R3, i $R4, p $mui.InstFilesPage, p 3006, p 0, p 0) p.s'
+    Pop $0
+    ${If} $0 != 0
+      SendMessage $0 ${WM_SETFONT} $saUnSmallFont 0
+      SetCtlColors $0 "C4B5FD" "171B2B"
+    ${EndIf}
+
+    ${If} $mui.InstFilesPage.ShowLogButton != 0
+      IntOp $R1 $saUnUsableW * 68
+      IntOp $R1 $R1 / 100
+      IntOp $R2 $saUnBoxH * 17
+      IntOp $R2 $R2 / 100
+      IntOp $R2 $saUnBoxY + $R2
+      IntOp $R3 $saUnUsableW - $R1
+      IntOp $R3 $R3 - $saUnPadPx
+      IntOp $R4 $saUnBoxH * 66
+      IntOp $R4 $R4 / 100
+      System::Call 'USER32::GetWindowLongW(p $mui.InstFilesPage.ShowLogButton, i -16) i.r0'
+      IntOp $0 $0 | ${SA_WS_CLIPSIBLINGS}
+      System::Call 'USER32::SetWindowLongW(p $mui.InstFilesPage.ShowLogButton, i -16, i r0)'
+      System::Call 'USER32::SetWindowPos(p $mui.InstFilesPage.ShowLogButton, p 0, i $R1, i $R2, i $R3, i $R4, i 0x0010)'
+      System::Call 'UXTHEME::SetWindowTheme(p $mui.InstFilesPage.ShowLogButton, w "DarkMode_Explorer", p 0)'
+    ${EndIf}
+
+    System::Call 'USER32::CreateWindowExW(i 0, w "STATIC", w "", i ${WS_CHILD}|${WS_VISIBLE}|${SA_WS_CLIPSIBLINGS}|${SA_SS_BITMAP}|${SA_SS_REALSIZECONTROL}, i 0, i $saUnBoxY, i $saUnUsableW, i $saUnBoxH, p $mui.InstFilesPage, p 3007, p 0, p 0) p.s'
+    Pop $saUnCardHwnd
+    StrCpy $R3 $saUnUsableW
+    StrCpy $R4 $saUnBoxH
+    StrCpy $R5 0
+    StrCpy $R6 0xFF7000FF
+    StrCpy $R7 0xFF7000FF
+    Call un.SecretAreaBuildStyledBoxBmp
+    StrCpy $saUnTempBmp2 $saUnTmpBmp
+    ${If} $saUnCardHwnd != 0
+    ${AndIf} $saUnTempBmp2 != 0
+      SendMessage $saUnCardHwnd ${STM_SETIMAGE} ${IMAGE_BITMAP} $saUnTempBmp2
+      System::Call 'USER32::SetWindowPos(p $saUnCardHwnd, p 1, i 0, i $saUnBoxY, i $saUnUsableW, i $saUnBoxH, i 0x0010)'
+    ${EndIf}
+
+    GetDlgItem $0 $mui.InstFilesPage 3006
+    ${If} $0 != 0
+      System::Call 'USER32::SetWindowPos(p r0, p 0, i 0, i 0, i 0, i 0, i 0x0013)'
+      System::Call 'USER32::InvalidateRect(p r0, p 0, i 1)'
+    ${EndIf}
+    ${If} $mui.InstFilesPage.ShowLogButton != 0
+      System::Call 'USER32::SetWindowPos(p $mui.InstFilesPage.ShowLogButton, p 0, i 0, i 0, i 0, i 0, i 0x0013)'
+      System::Call 'USER32::InvalidateRect(p $mui.InstFilesPage.ShowLogButton, p 0, i 1)'
+    ${EndIf}
+
+    ${If} $mui.InstFilesPage.Log != 0
+      IntOp $R2 $saUnDlgH * 595
+      IntOp $R2 $R2 / 1000
+      IntOp $R4 $saUnDlgH * 395
+      IntOp $R4 $R4 / 1000
+      System::Call 'USER32::SetWindowPos(p $mui.InstFilesPage.Log, p 0, i 0, i $R2, i $saUnUsableW, i $R4, i 0x0010)'
+      System::Call 'UXTHEME::SetWindowTheme(p $mui.InstFilesPage.Log, w "DarkMode_Explorer", p 0)'
+      SendMessage $mui.InstFilesPage.Log ${SA_LVM_SETBKCOLOR} 0 0x002B1B17
+      SendMessage $mui.InstFilesPage.Log ${SA_LVM_SETTEXTBKCOLOR} 0 0x002B1B17
+      SendMessage $mui.InstFilesPage.Log ${SA_LVM_SETTEXTCOLOR} 0 0x00FFF3F5
+      ShowWindow $mui.InstFilesPage.Log ${SW_HIDE}
+    ${EndIf}
+
+    System::Call 'USER32::InvalidateRect(p $mui.InstFilesPage, p 0, i 1)'
+    System::Call 'USER32::UpdateWindow(p $mui.InstFilesPage)'
+
+    Push "$PLUGINSDIR\sa-step.wav"
+    Call un.SecretAreaPlaySound
+  FunctionEnd
+
+  Function un.SecretAreaUnFinishShow
+    Call un.SecretAreaEnsureAssets
+    Call un.SecretAreaCleanupPageGdi
+
+    ; Restore persistent branded chrome in case MUI2 Finish.nsh hid outer header/divider
+    ${If} $saUnSidebarCtrl != 0
+      ShowWindow $saUnSidebarCtrl ${SW_SHOW}
+    ${EndIf}
+    ${If} $saUnDividerCtrl != 0
+      ShowWindow $saUnDividerCtrl ${SW_SHOW}
+    ${EndIf}
+    ${If} $mui.Header.Background != 0
+      ShowWindow $mui.Header.Background ${SW_SHOW}
+    ${EndIf}
+    ${If} $saUnHeaderAccentCtrl != 0
+      ShowWindow $saUnHeaderAccentCtrl ${SW_SHOW}
+    ${EndIf}
+    ${If} $mui.Header.Image != 0
+      ShowWindow $mui.Header.Image ${SW_SHOW}
+    ${EndIf}
+    ${If} $mui.Header.Text != 0
+      ShowWindow $mui.Header.Text ${SW_SHOW}
+    ${EndIf}
+    ${If} $saUnFooterDividerCtrl != 0
+      ShowWindow $saUnFooterDividerCtrl ${SW_SHOW}
+    ${EndIf}
+    ${If} $mui.Branding.Text != 0
+      ShowWindow $mui.Branding.Text ${SW_SHOW}
+    ${EndIf}
+    ${If} $mui.Branding.Background != 0
+      ShowWindow $mui.Branding.Background ${SW_HIDE}
+    ${EndIf}
+    ShowWindow $mui.Line.Standard ${SW_HIDE}
+    ShowWindow $mui.Line.FullWindow ${SW_HIDE}
+
+    !insertmacro MUI_HEADER_TEXT "$(SA_UN_FINISH_HEADER_TITLE)" ""
+    Push "$PLUGINSDIR\sa-completion.ico"
+    Call un.SecretAreaSetHeaderIcon
+    Push "$(SA_UN_FINISH_HEADER_TITLE)"
+    Call un.SecretAreaSetHeaderTitle
+    Call un.SecretAreaHideHeaderSubText
+
+    SendMessage $mui.Button.Next ${WM_SETTEXT} 0 "STR:$(SA_FINISH_BTN)"
+    EnableWindow $mui.Button.Next 1
+    SendMessage $mui.Button.Next ${SA_BM_SETSTYLE} 1 1
+    EnableWindow $mui.Button.Back 0
+
+    ${If} $saUnFinishHaloCtrl == 0
+      !insertmacro SA_MapRightRect $HWNDPARENT 347 221 53 20
+      System::Call 'USER32::CreateWindowExW(i 0, w "STATIC", w "", i ${WS_CHILD}|${WS_VISIBLE}|${SA_WS_CLIPSIBLINGS}|${SA_SS_BITMAP}|${SA_SS_REALSIZECONTROL}, i R1, i R2, i R3, i R4, p $HWNDPARENT, p 2005, p 0, p 0) p.s'
+      Pop $saUnFinishHaloCtrl
+      StrCpy $R5 2
+      StrCpy $R6 0xFFFFC000
+      StrCpy $R7 0xFF7000FF
+      Call un.SecretAreaBuildStyledBoxBmp
+      StrCpy $saUnFinishHaloBmp $saUnTmpBmp
+      ${If} $saUnFinishHaloCtrl != 0
+      ${AndIf} $saUnFinishHaloBmp != 0
+        SendMessage $saUnFinishHaloCtrl ${STM_SETIMAGE} ${IMAGE_BITMAP} $saUnFinishHaloBmp
+        System::Call 'USER32::SetWindowPos(p $saUnFinishHaloCtrl, p 1, i 0, i 0, i 0, i 0, i 0x0013)'
+      ${EndIf}
+    ${Else}
+      ShowWindow $saUnFinishHaloCtrl ${SW_SHOW}
+    ${EndIf}
+
+    ${If} $mui.FinishPage.Image != 0
+      ShowWindow $mui.FinishPage.Image ${SW_HIDE}
+    ${EndIf}
+    ${If} $mui.FinishPage.Title != 0
+      ShowWindow $mui.FinishPage.Title ${SW_HIDE}
+    ${EndIf}
+    ${If} $mui.FinishPage.Text != 0
+      ShowWindow $mui.FinishPage.Text ${SW_HIDE}
+    ${EndIf}
+
+    StrCpy $saUnDlg $mui.FinishPage
+    SetCtlColors $saUnDlg "F5F3FF" "090B18"
+    Push $saUnDlg
+    Call un.SecretAreaSnapPageTo1018
+    Push $saUnDlg
+    Call un.SecretAreaMeasureClient
+
+    IntOp $saUnBoxY $saUnDlgH * 20
+    IntOp $saUnBoxY $saUnBoxY / 1000
+    IntOp $saUnBoxH $saUnDlgH * 220
+    IntOp $saUnBoxH $saUnBoxH / 1000
+    IntOp $saUnIconPx $saUnBoxH * 52
+    IntOp $saUnIconPx $saUnIconPx / 100
+    ${If} $saUnIconPx < 20
+      StrCpy $saUnIconPx 20
+    ${EndIf}
+    ${If} $saUnIconPx > 32
+      StrCpy $saUnIconPx 32
+    ${EndIf}
+
+    StrCpy $R1 $saUnPadPx
+    IntOp $R2 $saUnBoxH - $saUnIconPx
+    IntOp $R2 $R2 / 2
+    IntOp $R2 $saUnBoxY + $R2
+
+    ${NSD_CreateIcon} 0u 0u 20u 20u ""
+    Pop $saUnCardHwnd
+    SetCtlColors $saUnCardHwnd "" "171B2B"
+    System::Call 'USER32::SetWindowPos(p $saUnCardHwnd, p 0, i $R1, i $R2, i $saUnIconPx, i $saUnIconPx, i 0x0010)'
+    StrCpy $saUnTmpIconPath "$PLUGINSDIR\sa-completion.ico"
+    Call un.SecretAreaLoadCardIcon
+    StrCpy $saUnTempIcon0 $saUnTmpIcon
+
+    IntOp $R1 $saUnPadPx + $saUnIconPx
+    IntOp $R1 $R1 + $saUnPadPx
+    IntOp $R3 $saUnUsableW - $R1
+    IntOp $R3 $R3 - $saUnPadPx
+    IntOp $R2 $saUnBoxY + 2
+    IntOp $R4 $saUnBoxH - 4
+    ${NSD_CreateLabel} 0u 0u 40u 14u "$(SA_UN_FINISH_HERO_T)"
+    Pop $0
+    SendMessage $0 ${WM_SETFONT} $saUnCardTitleFont 0
+    SetCtlColors $0 "F5F3FF" "171B2B"
+    Push $0
+    Call un.SecretAreaEnableSingleLineLabel
+    System::Call 'USER32::SetWindowPos(p $0, p 0, i $R1, i $R2, i $R3, i $R4, i 0x0010)'
+
+    ${NSD_CreateBitmap} 0u 0u 40u 20u ""
+    Pop $saUnCardHwnd
+    Call un.SecretAreaPrepBoxBitmapStyle
+    StrCpy $R3 $saUnUsableW
+    StrCpy $R4 $saUnBoxH
+    StrCpy $R5 2
+    StrCpy $R6 0xFF7000FF
+    StrCpy $R7 0xFFFFC000
+    Call un.SecretAreaBuildStyledBoxBmp
+    StrCpy $saUnTempBmp1 $saUnTmpBmp
+    ${If} $saUnTempBmp1 != 0
+      SendMessage $saUnCardHwnd ${STM_SETIMAGE} ${IMAGE_BITMAP} $saUnTempBmp1
+    ${EndIf}
+    System::Call 'USER32::SetWindowPos(p $saUnCardHwnd, p 1, i 0, i $saUnBoxY, i $saUnUsableW, i $saUnBoxH, i 0x0010)'
+
+    !insertmacro SA_UnRenderFeatureCard 0 290 220 "$PLUGINSDIR\sa-launcher.ico"  "$(SA_UN_FINISH_REMOVED_T)" $saUnTempBmp2 $saUnTempIcon1
+    !insertmacro SA_UnRenderFeatureCard 1 290 220 "$PLUGINSDIR\sa-downloads.ico" "$(SA_UN_FINISH_CLEANED_T)" $saUnTempBmp3 $saUnTempIcon2
+
+    ; Farewell message card
+    IntOp $saUnBoxY $saUnDlgH * 560
+    IntOp $saUnBoxY $saUnBoxY / 1000
+    IntOp $saUnBoxH $saUnDlgH * 280
+    IntOp $saUnBoxH $saUnBoxH / 1000
+    StrCpy $R1 $saUnPadPx
+    IntOp $R2 $saUnBoxY + $saUnPadPx
+    IntOp $R3 $saUnUsableW - $saUnPadPx
+    IntOp $R3 $R3 - $saUnPadPx
+    IntOp $R4 $saUnBoxH - $saUnPadPx
+    IntOp $R4 $R4 - $saUnPadPx
+    ${NSD_CreateLabel} 0u 0u 40u 14u "$(SA_UN_FINISH_THANKS)"
+    Pop $0
+    SendMessage $0 ${WM_SETFONT} $saUnBoldFont 0
+    SetCtlColors $0 "C4B5FD" "171B2B"
+    Push $0
+    Call un.SecretAreaEnableNoPrefix
+    System::Call 'USER32::SetWindowPos(p $0, p 0, i $R1, i $R2, i $R3, i $R4, i 0x0010)'
+
+    ${NSD_CreateBitmap} 0u 0u 40u 16u ""
+    Pop $saUnCardHwnd
+    Call un.SecretAreaPrepBoxBitmapStyle
+    StrCpy $R3 $saUnUsableW
+    StrCpy $R4 $saUnBoxH
+    StrCpy $R5 0
+    StrCpy $R6 0xFF7000FF
+    StrCpy $R7 0xFF7000FF
+    Call un.SecretAreaBuildStyledBoxBmp
+    StrCpy $saUnTempBmp4 $saUnTmpBmp
+    ${If} $saUnTempBmp4 != 0
+      SendMessage $saUnCardHwnd ${STM_SETIMAGE} ${IMAGE_BITMAP} $saUnTempBmp4
+    ${EndIf}
+    System::Call 'USER32::SetWindowPos(p $saUnCardHwnd, p 1, i 0, i $saUnBoxY, i $saUnUsableW, i $saUnBoxH, i 0x0010)'
+
+    IntOp $R2 $saUnDlgH * 912
+    IntOp $R2 $R2 / 1000
+    IntOp $R3 $saUnUsableW - 84
+    IntOp $R4 $saUnDlgH * 88
+    IntOp $R4 $R4 / 1000
+    ${NSD_CreateLabel} 0u 0u 40u 14u "$(SA_UN_FINISH_HINT)"
+    Pop $0
+    SendMessage $0 ${WM_SETFONT} $saUnSmallFont 0
+    SetCtlColors $0 "9D7BFF" "090B18"
+    Push $0
+    Call un.SecretAreaEnableSingleLineLabel
+    System::Call 'USER32::SetWindowPos(p $0, p 0, i 0, i $R2, i $R3, i $R4, i 0x0010)'
+
+    Push $R2
+    Push $R4
+    Call un.SecretAreaCreateSoundToggle
+
+    nsDialogs::SetRTL $(^RTL)
+    Push "$PLUGINSDIR\sa-complete.wav"
+    Call un.SecretAreaPlaySound
+  FunctionEnd
+
+  Function un.SecretAreaUnFinishLeave
+    Call un.SecretAreaPlayClick
+    ${If} $saUnFinishHaloCtrl != 0
+      ShowWindow $saUnFinishHaloCtrl ${SW_HIDE}
+    ${EndIf}
+    Call un.SecretAreaCleanupPageGdi
   FunctionEnd
 !macroend
 
